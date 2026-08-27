@@ -1,3 +1,3 @@
 # Thulémon
 
-Pokémon GO and Monster Hunter Now like clone.
+Augmented reality tabletop, Pokémon GO / Monster Hunter Now.
