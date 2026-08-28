@@ -1,3 +1,3 @@
 # Thulémon
 
-Augmented reality, Pokémon GO / Monster Hunter Now clone.
+Augmented reality, Monster Hunter Now / Pokémon GO.
